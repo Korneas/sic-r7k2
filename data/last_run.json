@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:01:34Z",
+ "generated_at": "2026-12-04T09:28:00Z",
  "counts": {
   "sale_active": 17931,
   "rent_active": 2669,
@@ -10,22 +10,22 @@
  },
  "runs": [
   {
-   "at": "2026-11-29T14:01:45Z",
+   "at": "2026-11-29T18:57:55Z",
    "source": "m2",
-   "mode": "full",
-   "fetched": 9628,
+   "mode": "incremental",
+   "fetched": 9630,
    "new": 2,
-   "removed": 107,
+   "removed": 0,
    "errors": 0,
    "ok": true
   },
   {
-   "at": "2026-11-29T14:01:45Z",
+   "at": "2026-11-29T18:57:55Z",
    "source": "fr",
-   "mode": "full",
-   "fetched": 10668,
-   "new": 6,
-   "removed": 97,
+   "mode": "incremental",
+   "fetched": 1051,
+   "new": 3,
+   "removed": 0,
    "errors": 0,
    "ok": true
   }
