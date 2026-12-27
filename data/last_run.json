@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-26T20:57:01Z",
+ "generated_at": "2026-12-27T02:30:21Z",
  "counts": {
-  "sale_active": 16750,
-  "rent_active": 2423,
-  "groups": 14495,
-  "exported": 14232,
-  "scored": 13680,
+  "sale_active": 16758,
+  "rent_active": 2427,
+  "groups": 14502,
+  "exported": 14239,
+  "scored": 13687,
   "no_coords": 263
  },
  "runs": [
   {
-   "at": "2026-12-24T02:58:38Z",
+   "at": "2026-12-24T12:14:13Z",
    "source": "m2",
-   "mode": "incremental",
-   "fetched": 9094,
-   "new": 29,
-   "removed": 0,
+   "mode": "full",
+   "fetched": 8896,
+   "new": 0,
+   "removed": 33,
    "errors": 0,
    "ok": true
   },
   {
-   "at": "2026-12-24T02:58:38Z",
+   "at": "2026-12-24T12:14:13Z",
    "source": "fr",
-   "mode": "incremental",
-   "fetched": 1027,
-   "new": 53,
-   "removed": 0,
+   "mode": "full",
+   "fetched": 10557,
+   "new": 17,
+   "removed": 106,
    "errors": 0,
    "ok": true
   }
